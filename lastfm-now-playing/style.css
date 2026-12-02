@@ -1,0 +1,48 @@
+html {
+    font-family: "Lexend Deca";
+    font-size: 13px;
+    color: rgb(127,127,127);
+    text-transform: lowercase;
+}
+
+table {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.refresh {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+}
+
+td {
+    vertical-align: middle;
+}
+
+td#cover {
+	padding-right: 5px;
+}
+
+td#date {
+	font-style: italic;
+}
+
+a {
+    text-decoration: none;
+    /* color: white; */
+    color: rgb(127,127,127);
+
+}
+
+a#track {
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b30044;
+}
+
+#album-cover{
+    border-radius: 12px;
+}

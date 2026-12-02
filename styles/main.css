@@ -839,3 +839,7 @@ a{
     color: white !important;
     text-decoration: underline;
 }
+
+.guestcontenttext{
+    color:red !important;
+}
