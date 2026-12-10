@@ -5,8 +5,74 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="3a7b67bf-a4e4-40e3-b3c5-9927e41158d4" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/404.html" beforeDir="false" afterPath="$PROJECT_DIR$/404.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/blank.sbsdata" beforeDir="false" afterPath="$PROJECT_DIR$/blank.sbsdata" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/blog/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/blog/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/comms/img/bodypose.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/comms/img/expression.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/comms/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/comms/scripts/comm_math.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/comms/styles/comms.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/contact/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/contact/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lastfm-now-playing/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/lastfm-now-playing/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/links/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/links/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/header.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/logo.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/pl/000.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/pl/001.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/pl/002.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/wcgraphic copy.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/images/wcgraphic.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/old.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/styles/fontawesome.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/old_ee/original/styles/main.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/bad_responsive.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/checkout.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/currency.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/img/cashapp.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/img/paypal.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/img/venmo.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/pay/styles/checkout.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/waywork.js" beforeDir="false" afterPath="$PROJECT_DIR$/scripts/waywork.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/startpage/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/startpage/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/bad_responsive.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/imgs/logo-clear.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/rules.htm" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/rules.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statchat/styles/chat.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/statgpt/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/statgpt/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/timeline/darktweets.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timeline/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timeline/lighttweets.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/timeline/tweetfeed.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/wallpapers/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/bloom.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/crumpled_up_mobile.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/location.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/outoffocus.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/paper.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/paper_city.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/paper_dark.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/squares.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/swirls.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/full/tubular.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/bloom.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/crumpled_up_mobile.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/location.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/outoffocus.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/paper.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/paper_city.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/paper_dark.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/squares.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/swirls.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/imgs/thumbs/tubular.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/mobilewpgallery.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/wallpapers/mobile/styles/phonewp.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,6 +85,65 @@
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0006116583459386" />
+      <entry key="MS500" value="1.355008406411176" />
+      <entry key="S2" value="2.6955251840849184" />
+      <entry key="S5" value="3.3810495963554166" />
+      <entry key="S10" value="3.6714447781197865" />
+      <entry key="S30" value="4.150172846587666" />
+      <entry key="S60" value="8.424369049993606" />
+      <entry key="M2" value="23.942516904265865" />
+      <entry key="M5" value="55.46485392883569" />
+      <entry key="M10" value="75.64130626666962" />
+      <entry key="M15" value="84.19697481626147" />
+      <entry key="M30" value="93.91705086762971" />
+      <entry key="H1" value="99.27411367503143" />
+      <entry key="H2" value="102.08903166460398" />
+      <entry key="H4" value="103.53225785797181" />
+      <entry key="D1" value="104.7536518933941" />
+      <entry key="W1" value="104.96476489305275" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0026345250761545085" />
+      <entry key="MS500" value="0.5628080404830151" />
+      <entry key="S2" value="2.293586821692727" />
+      <entry key="S5" value="3.1827286463066478" />
+      <entry key="S10" value="3.5643711967099514" />
+      <entry key="S30" value="4.111426485253759" />
+      <entry key="S60" value="8.39501392164383" />
+      <entry key="M2" value="23.907344434730458" />
+      <entry key="M5" value="55.431961510780035" />
+      <entry key="M10" value="75.61842846100093" />
+      <entry key="M15" value="84.17986471094416" />
+      <entry key="M30" value="93.9074293383877" />
+      <entry key="H1" value="99.26900694753945" />
+      <entry key="H2" value="102.08640028543958" />
+      <entry key="H4" value="103.53092213708145" />
+      <entry key="D1" value="104.75342644516358" />
+      <entry key="W1" value="104.96473261629613" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -27,28 +152,28 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;JavaScript Debug.404.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.index.html.executor&quot;: &quot;Debug&quot;,
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/statera/Documents/GitHub/staterasite&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settings.ide.settings.web.browsers&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.404.html.executor": "Run",
+    "JavaScript Debug.index.html.executor": "Run",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "last_opened_file_path": "C:/Users/statera/Documents/GitHub/staterasite",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "reference.settings.ide.settings.web.browsers",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -78,6 +203,8 @@
       <workItem from="1796611869156" duration="57000" />
       <workItem from="1796611943114" duration="270000" />
       <workItem from="1796612359809" duration="7000" />
+      <workItem from="1796798167320" duration="2837000" />
+      <workItem from="1796859597978" duration="2061000" />
     </task>
     <servers />
   </component>

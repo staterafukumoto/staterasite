@@ -21,6 +21,7 @@
 
 window.wayworkversion = "1.0"
 window.generatedids = [];
+window.wwDebug = false
 console.log("%cwayworkjs version: " + wayworkversion, "font-size:12px;color: white; width: 100%; background: black; display: block;")
 
 function removeTag(taguuid) {

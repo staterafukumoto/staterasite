@@ -1,5 +1,4 @@
-// get your own last.fm api key from https://www.last.fm/api/account/create
-const LASTFM_API_KEY = "d74f9fdb9c79a50ffac2ca0700892ca1"
+const LASTFM_API_KEY = "1dabc74a346c5dcbf13c78770ebd6cec"
 const username = "statera2077" // change username here
 const url = "https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&format=json&api_key=" + LASTFM_API_KEY + "&limit=1&user=" + username
 
@@ -69,9 +68,3 @@ trackElem.appendChild(trackLinkElem)
 artistElem.textContent = artist
 dateElem.appendChild(userLinkElem)
 albumcoverElem.src = imageLink
-
-console.log(
-    "Artist: " + artist + "\n" +
-    "Track: " + track + "\n" +
-    "Date: " + relative_time + "\n" +
-    "Now playing: " + now_playing)
